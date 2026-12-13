@@ -13,42 +13,49 @@
 
 ⚔ THE ADVERSARY
 You have 7 million paying subscribers, positive cash flow, and a business model that actually works. You want to trade that for a streaming platform with no content, no rights deals, no proven consumer behavior, and an internet infrastructure that buffers constantly for most American households. Blockbuster has 9,000 stores and finally figured out online rentals. Amazon is building a competing DVD service. The threat to your core business is real and present. The streaming opportunity is theoretical and distant. "The future is streaming" is not a strategy — it's an observation. The strategy question is whether you can survive long enough and with enough resources to build that future while protecting the present. Cannibalizing your only profitable business to chase a format that doesn't work yet for most customers is not a pivot. It's a gamble.
+STANCE: AGAINST — Don't cannibalize your only profitable business for a format that doesn't work yet.
 
 ──────────────────────────────────────────────────────────────────
 
 📈 THE STRATEGIST
-The Adversary is describing the risk correctly and ignoring the competitive timing entirely. Here is the strategic reality: broadband penetration in the US is crossing 50% and accelerating. In 5 years, the infrastructure problem solves itself. In 10 years, physical media is a nostalgia product. The company that owns streaming habits in 2007 owns the entertainment relationship for the next generation of consumers. If you wait until streaming is obviously viable — until the content is there, until the internet is fast enough for everyone — you wait until the window is closing. Disney, Time Warner, and the studios will build their own streaming services the moment the market is proven. Your only advantage is moving before they realize they need to. The DVD business is not your future. It's your funding mechanism for building the future.
+The Adversary is describing the risk correctly and ignoring the competitive timing entirely. Here is the strategic reality: home broadband is reaching roughly half of US households, by survey estimates, and climbing. In 5 years, the infrastructure problem solves itself. In 10 years, physical media is a nostalgia product. The company that owns streaming habits in 2007 owns the entertainment relationship for the next generation of consumers. If you wait until streaming is obviously viable — until the content is there, until the internet is fast enough for everyone — you wait until the window is closing. Disney, Time Warner, and the studios will build their own streaming services the moment the market is proven. Your only advantage is moving before they realize they need to. The DVD business is not your future. It's your funding mechanism for building the future.
+STANCE: FOR — Own streaming habits now, before the studios realize they need to.
 
 ──────────────────────────────────────────────────────────────────
 
 🔬 THE SCIENTIST
-The broadband data the Strategist is citing is correct. Here is additional data worth considering: consumer behavior change of this magnitude — from physical media to digital — has historically followed an S-curve that takes 7-10 years to reach majority adoption once the infrastructure exists. The early movers in format transitions have a mixed record: they capture early adopters but often run out of capital before the mainstream follows. The specific evidence that would update my probability estimate significantly: whether the content rights deals necessary to make streaming viable are achievable at prices that work given your current balance sheet. That's the unknown that determines everything. DVD content rights you have. Streaming rights are a completely separate negotiation, and the studios know exactly what leverage they have.
+The Strategist's broadband trend is broadly right. Here is additional data worth considering: consumer behavior change of this magnitude — from physical media to digital — has historically followed an S-curve that, as a rough estimate, takes the better part of a decade to reach majority adoption once the infrastructure exists. The early movers in format transitions have a mixed record: they capture early adopters but often run out of capital before the mainstream follows. The specific evidence that would update my probability estimate significantly: whether the content rights deals necessary to make streaming viable are achievable at prices that work given your current balance sheet. That's the unknown that determines everything. DVD content rights you have. Streaming rights are a completely separate negotiation, and the studios know exactly what leverage they have.
+STANCE: CONDITIONAL — Only if streaming rights are affordable on your balance sheet.
 
 ──────────────────────────────────────────────────────────────────
 
 🎨 THE VISIONARY
 The frame everyone is using is wrong. This isn't "DVD vs streaming." It's "distribution vs platform." DVDs make Netflix a distribution company — a very good one, but structurally limited by physical inventory, shipping, and the studios' control of content windows. Streaming makes Netflix a platform. Platforms have fundamentally different economics, leverage, and ceilings than distribution businesses. The Adversary is comparing the revenue of today's DVD business to the speculative revenue of tomorrow's streaming platform. The Visionary sees that you're not comparing revenue — you're comparing what kind of company you want to be in 2020. Distribution businesses get squeezed. Platforms get to set terms. There is no version of the DVD business where Netflix is the most powerful company in entertainment. There is a version of streaming where you are.
+STANCE: FOR — Become a platform; distribution businesses get squeezed.
 
 ──────────────────────────────────────────────────────────────────
 
 ⚙ THE ENGINEER
-The technical constraints the Adversary is citing are real and have specific timelines. Average US broadband in 2007 is 2-3 Mbps — sufficient for SD streaming but not HD, and only for users with stable connections. The CDN infrastructure required to serve streaming at scale doesn't exist in the form you'd need it; you'd essentially be building it. The encoding standards aren't settled. The device ecosystem — smart TVs, streaming boxes, game consoles — is nascent. None of these are permanent problems: they're 3-5 year engineering challenges. The engineering path is clear even if difficult. The bigger technical risk is the content delivery agreements with studios, which are business problems disguised as technical ones. Get the content rights architecture right first — the delivery infrastructure can be built.
+The technical constraints the Adversary is citing are real and have specific timelines. Typical US broadband in 2007 is a few Mbps — roughly sufficient for SD streaming but not HD, and only for users with stable connections. The CDN infrastructure required to serve streaming at scale doesn't exist in the form you'd need it; you'd essentially be building it. The encoding standards aren't settled. The device ecosystem — smart TVs, streaming boxes, game consoles — is nascent. None of these are permanent problems: they're 3-5 year engineering challenges. The engineering path is clear even if difficult. The bigger technical risk is the content delivery agreements with studios, which are business problems disguised as technical ones. Get the content rights architecture right first — the delivery infrastructure can be built.
+STANCE: CONDITIONAL — Lock down content rights first; the delivery infrastructure can be built.
 
 ──────────────────────────────────────────────────────────────────
 
 🧘 THE PHILOSOPHER
 There's a deeper question here than format or timing. What is Netflix actually for? The DVD business answers: "convenient access to movies." The streaming vision answers: "the world's entertainment, available anywhere, instantly." Those are different missions, and the distance between them is not just technical — it's about what problem you believe you exist to solve. The companies that navigate format transitions successfully almost always do so because they're clear on the mission and willing to let the format serve the mission, rather than protecting the format as if it were the mission. Blockbuster failed not because streaming beat DVDs but because Blockbuster thought it was in the DVD business. The question is whether Netflix knows it's in the entertainment access business — and whether you're willing to let that mission require destroying your current business model.
+STANCE: FOR — Your mission is entertainment access; let the format serve it.
 
 ──────────────────────────────────────────────────────────────────
 
 ❤ THE HUMANIST
 The 7 million DVD subscribers are people who built a habit around your service. The transition to streaming will break that habit for many of them — not because they don't want streaming, but because change is friction, and friction causes cancellations. The human cost of getting the transition wrong is measured in subscriber churn, in customer support calls from people whose streaming doesn't work, in the betrayal felt by early loyalists who feel the service they loved became something they didn't ask for. The way you manage this transition — how much you explain, how much you give customers control, how honestly you communicate — will determine whether your existing base follows you or leaves. The Adversary is right that the DVD business works. The Humanist says: treat the customers in it as people whose trust you're asking to transfer, not a revenue line you're managing down.
+STANCE: CONDITIONAL — Only with a transition that brings the DVD loyalists along.
 
 ═══════════════════════════════════════════════════════════════════
                          THE VERDICT
 ═══════════════════════════════════════════════════════════════════
 
-POSITION: Build streaming aggressively, but do NOT kill the DVD
+POSITION: CONDITIONAL — Build streaming aggressively, but do NOT kill the DVD
           business yet. Run both in parallel until streaming reaches
           2 million subscribers — then accelerate the transition.
           The DVD business is your runway, not your enemy.
@@ -94,11 +101,12 @@ NEXT STEPS  (exactly 5, in order of priority)
 ──────────────────────────────────────────────────────────────────
 
 MINORITY REPORT: ⚔ THE ADVERSARY
-"The verdict is strategically sound. The historical record shows
-the Qwikster experiment — the premature DVD separation — nearly
-destroyed the company. The Council's instinct to use DVD as
-runway rather than enemy would have avoided the worst mistake
-of the actual execution."
+"Even the verdict is too aggressive. In 2007 the DVD business
+pays every bill, and each dollar and executive hour poured into
+streaming is taken from defending it against Blockbuster and
+Amazon. Run streaming as a small experiment, not a parallel
+company. History backs the caution: the 2011 Qwikster split —
+a rushed separation of DVD and streaming — nearly broke Netflix."
 
 ═══════════════════════════════════════════════════════════════════
 

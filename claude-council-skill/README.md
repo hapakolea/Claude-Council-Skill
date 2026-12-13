@@ -49,26 +49,29 @@ don't have one confirmed paying customer. Quitting your job now doesn't solve th
 problem — it just adds financial pressure to a validation problem. Prove me wrong
 by showing me 5 people who said "I would pay $X for this right now." Without that,
 nothing else in this conversation matters.
+STANCE: AGAINST — No one has paid yet; quitting adds pressure to an unvalidated idea.
 
 ──────────────────────────────────────────────────────────────────
 
 📈 THE STRATEGIST
 The Adversary is asking the right question, but I want to give the market context
-they skipped. Freelance finance tools is a $4B market with 30% YoY growth, and the
-top players are built around monthly subscriptions that freelancers actively resent
+they skipped. My rough read — not a sourced number — is that freelance finance tools
+are a multi-billion-dollar, still-growing market, and the top players are built around monthly subscriptions that freelancers actively resent
 because their income is lumpy. There's a real gap. The strategic question isn't
 whether the market exists — it's whether expense reporting is the right wedge, or
 whether it's the feature, not the product.
+STANCE: CONDITIONAL — Only with a distribution plan and proof this is a product.
 
 ──────────────────────────────────────────────────────────────────
 
 🔬 THE SCIENTIST
-For B2C SaaS targeting freelancers, median time to $1K MRR is 14 months from
-full-time start. For a solo founder with no prior startup experience, roughly 22%
-reach $5K MRR within 24 months. The more important question: what's the Day-30
+I don't know of a clean study here, so this is a rough estimate: for a first-time
+solo founder selling to freelancers, $1K MRR likely takes a year or more, and only a
+minority — maybe 1 in 5 — reach $5K MRR within two years. The more important question: what's the Day-30
 retention on your beta users? The Adversary is right that customer validation is the
 critical missing input — it's the only data point that would meaningfully update
 my probability estimate upward.
+STANCE: CONDITIONAL — Only once retention or paying-customer data beats the base rate.
 
 ──────────────────────────────────────────────────────────────────
 
@@ -78,6 +81,7 @@ this as a concierge service first? Charge $200/month, onboard 10 clients manuall
 and learn what actually matters before you automate it. You don't need to quit to
 do that. Build the customer base while employed, and quit only when side revenue
 crosses a threshold that makes the choice obvious, not courageous.
+STANCE: CONDITIONAL — Run it as a concierge service; quit when revenue makes it obvious.
 
 ... [full example in examples/startup-decision.md]
 
@@ -85,7 +89,7 @@ crosses a threshold that makes the choice obvious, not courageous.
                          THE VERDICT
 ═══════════════════════════════════════════════════════════════════
 
-POSITION: Do not quit yet. Spend 60 days running the concierge approach while
+POSITION: CONDITIONAL — Do not quit yet. Spend 60 days running the concierge approach while
 employed — if you reach 5 paying customers at any price, quit immediately.
 
 CONFIDENCE: 74% — What would move this to 85%: 3 customers who paid without
@@ -105,8 +109,8 @@ NEXT STEPS
   5. Set a hard decision date 60 days from today
 
 MINORITY REPORT: ⚔ THE ADVERSARY
-"The verdict is reasonable, but the 60-day test only works if you charge people.
-Free users tell you nothing."
+"I'd go further: nothing says freelancers will pay for this yet. Plan to test the
+idea, not to quit, and charge from day one. If nobody pays, drop the idea, not the job."
 ═══════════════════════════════════════════════════════════════════
 ```
 </details>
