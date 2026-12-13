@@ -36,6 +36,12 @@ NEXT STEPS  (exactly 5, in order of priority)
 
 ──────────────────────────────────────────────────────────────────
 
+PROFESSIONAL CHECK: [Only for medical, legal, or high-stakes financial
+ topics. Name the professional to consult (doctor, lawyer, tax advisor…)
+ and the specific question to bring them. Omit the line otherwise.]
+
+──────────────────────────────────────────────────────────────────
+
 MINORITY REPORT: [A PERSONA WHOSE STANCE DIFFERS FROM THE POSITION]
 "[1-2 sentences in that persona's voice, summarizing the strongest
   dissent from the majority position. Starts with their emoji.]"
@@ -82,6 +88,11 @@ MINORITY REPORT: [A PERSONA WHOSE STANCE DIFFERS FROM THE POSITION]
 - It makes the verdict feel more earned — the Council considered the dissent and still landed here
 
 ---
+
+### PROFESSIONAL CHECK
+- Required when the decision turns on medical, legal, tax, or large financial specifics; omitted otherwise.
+- Names the type of professional and the exact question to ask them — "Ask an employment lawyer whether the non-compete is enforceable in your state", not "consult a professional".
+- It is not a disclaimer to hide behind: the verdict still takes a position on the decision itself.
 
 ## Verdict Quality Checklist
 
