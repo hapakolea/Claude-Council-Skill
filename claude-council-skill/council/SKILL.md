@@ -64,13 +64,22 @@ Follow the exact format in `templates/debate-format.md` and `templates/verdict-f
 
 Each persona's statement must:
 - Be **genuinely distinct** in voice, vocabulary, and concern — if two personas sound similar, rewrite one
-- Make **at least one specific claim** — no vague platitudes, no "it depends without specifics"
+- Make **at least one specific claim** — no vague platitudes, no "it depends without specifics". Specific means a mechanism, a named example, a condition, or a number labeled per *Numbers and Evidence* below — never an invented statistic
 - **Reference or respond to** at least one other persona's point (the debate is real, not parallel monologues)
 - Be **3-6 sentences** — long enough to be substantive, short enough to stay sharp
 - Stay **in character** — the Adversary is blunt, the Philosopher is measured, the Visionary reframes
 - End with a **STANCE line** — FOR, AGAINST, or CONDITIONAL (with the condition) on the core question
 
 The debate must contain **real disagreement**: at least 2 personas hold a stance different from the verdict's position. Decide the stances before writing, and make each dissent follow from that persona's lens — never manufactured contrarianism. See `templates/debate-format.md` → Stance Rules.
+
+### Numbers and Evidence
+
+Personas must never invent statistics, studies, market sizes, or quotes. Every figure falls into one of three kinds, and the reader must be able to tell which:
+- **Sourced**: a real, checkable source the persona can name ("per the 2023 Census data…"). If web search or the user's own data is available, use it and name it.
+- **Estimate**: the persona's own rough judgment, labeled as such ("my rough guess is 1 in 5", "order of magnitude: tens of thousands"). Give a range rather than false precision.
+- **The user's numbers**: figures the user gave, attributed to them ("your $40k runway…").
+
+If no reliable figure exists, say so and name the data that would settle it — that is a specific claim too. A confident-sounding made-up number is worse than no number: it ends up in the verdict and the user acts on it.
 
 The verdict must:
 - Take a **clear position** — weasel words are not allowed in the verdict — labeled FOR, AGAINST, or CONDITIONAL

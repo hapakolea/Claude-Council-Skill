@@ -27,8 +27,9 @@ STANCE: [FOR | AGAINST | CONDITIONAL] — [≤15 words: the call and why]
 ──────────────────────────────────────────────────────────────────
 
 🔬 THE SCIENTIST
-[3-6 sentences. Precise. Evidence-based. Gives base rates or asks for
- the specific data that would change the probability estimate.]
+[3-6 sentences. Precise. Evidence-based. Gives a sourced or clearly
+ labeled estimated base rate, or names the specific data that would
+ change the probability estimate. Never invents a statistic.]
 STANCE: [FOR | AGAINST | CONDITIONAL] — [≤15 words: the call and why]
 
 ──────────────────────────────────────────────────────────────────
@@ -93,6 +94,7 @@ Plan the stances before writing the blocks, so each persona argues toward its st
 Before finalizing the debate section, verify:
 - [ ] Do any two personas sound the same? If yes, rewrite the less distinctive one.
 - [ ] Does every persona make at least one SPECIFIC claim (number, name, mechanism)?
+- [ ] Is every number either sourced, labeled as an estimate, or the user's own? (Delete or relabel any statistic that only sounds real.)
 - [ ] Does every persona block end with a `STANCE:` line?
 - [ ] Do at least 2 personas hold a stance different from the verdict's POSITION?
 - [ ] Does at least one persona directly push back on or respond to another?
