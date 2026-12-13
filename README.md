@@ -61,6 +61,7 @@ You describe a decision, idea, or problem
 │  ❤  Humanist ───── the people, the psychology       │
 │                                                     │
 │  They debate each other. They disagree.             │
+│  Each one votes: FOR, AGAINST or CONDITIONAL.       │
 └─────────────────────────────────────────────────────┘
               │
               ▼
@@ -71,7 +72,7 @@ You describe a decision, idea, or problem
 │  CONFIDENCE:  74% (and why)                         │
 │  RISKS:       3 things that could kill this         │
 │  NEXT STEPS:  5 actions for tomorrow                │
-│  DISSENT:     The strongest counterargument         │
+│  DISSENT:     A dissenter's strongest counterpoint  │
 └─────────────────────────────────────────────────────┘
 ```
 
@@ -126,22 +127,27 @@ but you still don't have one confirmed paying customer. Quitting now
 doesn't solve that — it just adds financial pressure to a validation
 problem. Show me 5 people who said "I would pay $X for this right now."
 Without that, nothing else in this conversation matters.
+STANCE: AGAINST — No one has paid yet; quitting adds pressure to an unvalidated idea.
 
 ──────────────────────────────────────────────────────────────────
 
 📈 THE STRATEGIST
-The market gap is real — freelance finance tools is $4B with 30% YoY
-growth. But expense reporting might be the feature, not the product.
+The market gap looks real — my rough read, not a sourced number, is a
+multi-billion-dollar freelance finance market that's still growing. But
+expense reporting might be the feature, not the product.
 The strategic question isn't whether the market exists — it's whether
 this is the right wedge. I want to give the context the Adversary skipped.
+STANCE: CONDITIONAL — Only with a distribution plan and proof this is a product.
 
 ──────────────────────────────────────────────────────────────────
 
 🔬 THE SCIENTIST
-For B2C SaaS targeting freelancers, median time to $1K MRR is 14 months
-from full-time start. For solo founders with no prior startup experience,
-roughly 22% reach $5K MRR within 24 months. What's your Day-30 retention?
+I don't know of a clean study here, so this is a rough estimate: for a
+first-time solo founder selling to freelancers, expect $1K MRR to take a
+year or more, and only a minority — maybe 1 in 5 — to reach $5K MRR within
+two years. What's your Day-30 retention?
 That's the only number that would update my probability estimate upward.
+STANCE: CONDITIONAL — Only once retention or paying-customer data beats the base rate.
 
 ──────────────────────────────────────────────────────────────────
 
@@ -150,6 +156,7 @@ Wrong question. Don't debate quit vs stay. What if this starts as a
 concierge service? Charge $200/month, do the work manually, learn what
 actually matters before you automate it. Build customers while employed.
 Quit only when the decision is obvious — not courageous.
+STANCE: CONDITIONAL — Run it as a concierge service; quit when revenue makes it obvious.
 
 ──────────────────────────────────────────────────────────────────
 
@@ -159,6 +166,7 @@ it's a software spec from day one. Three months of solo development means
 architectural decisions that made sense in week 2 will need undoing in
 week 20. Freeze features. Instrument what you have. Find the one workflow
 users actually need before building anything else.
+STANCE: CONDITIONAL — Freeze features and find the one workflow users need first.
 
 ──────────────────────────────────────────────────────────────────
 
@@ -167,7 +175,9 @@ What does this mean to you beyond the outcome? Because if you're
 optimizing for "successful business" — the others are giving you the
 right advice. But if this is about autonomy, about building something
 that's yours — you're making a different decision entirely. Get clear
-on that first. Everything else follows.
+on that first. And if it's the second, I part ways with the others:
+five customers is the wrong test. Set a runway, pick a date, and go.
+STANCE: FOR — If this is about owning your work, set a runway date and go.
 
 ──────────────────────────────────────────────────────────────────
 
@@ -177,12 +187,14 @@ cost? The people around you have been watching. Have you had the honest
 conversation with your partner about what month 12 looks like when
 growth is slower than expected and financial pressure is real?
 That conversation matters more than anything else here.
+STANCE: CONDITIONAL — Only after an honest talk with your partner about the hard months.
 
 ═══════════════════════════════════════════════════════════════════
                          THE VERDICT
 ═══════════════════════════════════════════════════════════════════
 
-POSITION: Do not quit yet. Run a 60-day concierge test while employed.
+POSITION: CONDITIONAL — Do not quit yet. Run a 60-day concierge test
+          while employed.
           Get 5 paying customers → then quit immediately.
 
 CONFIDENCE: 74% — Strong market signals and founder conviction; drops
@@ -201,8 +213,9 @@ NEXT STEPS:
   5. Set a hard decision date: 60 days from today, quit or pivot
 
 MINORITY REPORT: ⚔ THE ADVERSARY
-"The verdict is reasonable — but the test only works if you charge.
-Free users tell you nothing. One paying customer beats 100 signups."
+"I'd go further: nothing says freelancers will pay for this yet. Plan to
+test the idea, not to quit — charge from day one. If nobody pays $20 for a
+month of manual help, drop the idea, not the job."
 ═══════════════════════════════════════════════════════════════════
 ```
 </details>
@@ -211,13 +224,13 @@ Free users tell you nothing. One paying customer beats 100 signups."
 <summary><strong>💰 "$160k stable job vs $130k + 0.4% equity at a Series B startup"</strong></summary>
 
 ```
-POSITION: Don't take it as presented. Negotiate equity to 0.6-0.8%
+POSITION: CONDITIONAL — Don't take it as presented. Negotiate equity to 0.6-0.8%
           or salary within $10k first. Their response is data.
 
 CONFIDENCE: 68%
 
 CRITICAL RISKS:
-  1. Equity Dilution Reality — 0.4% at Series B = ~0.27% at exit
+  1. Equity Dilution Reality — 0.4% at Series B ≈ 0.27% at exit (~30% dilution)
   2. Staff Title Trap        — clarify if it's architecture or just IC work
   3. Financial Stress        — $30k cut creates monthly anxiety that distorts decisions
 
@@ -226,14 +239,14 @@ MINORITY REPORT: 🎨 THE VISIONARY
 is to bet on yourself and stop modeling the median."
 ```
 
-[See full output →](examples/career-change.md)
+[See full output →](claude-council-skill/examples/career-change.md)
 </details>
 
 <details>
 <summary><strong>⚙️ "Should our 4-person startup refactor monolith to microservices?"</strong></summary>
 
 ```
-POSITION: Do not refactor. Run a 1-week diagnosis sprint to find
+POSITION: AGAINST — Do not refactor. Run a 1-week diagnosis sprint to find
           the actual pain points. Then targeted 2-3 week cleanup only.
 
 CONFIDENCE: 88%
@@ -243,12 +256,12 @@ CRITICAL RISKS:
   2. Morale Delay         — "not yet" without a cleanup plan demotivates engineers
   3. Premature Extraction — "just one service" always becomes three
 
-MINORITY REPORT: ⚔ THE ADVERSARY
-"Cleanup only works if someone owns it and enforces conventions.
-Without the authority, the codebase is back to this state in 3 months."
+MINORITY REPORT: 🎨 THE VISIONARY
+"If one part already has different load or release needs, extract it
+now while it's small. Wait until it hurts and you'll do it under pressure."
 ```
 
-[See full output →](examples/technical-architecture.md)
+[See full output →](claude-council-skill/examples/technical-architecture.md)
 </details>
 
 ---
