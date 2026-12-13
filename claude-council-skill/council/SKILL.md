@@ -68,12 +68,16 @@ Each persona's statement must:
 - **Reference or respond to** at least one other persona's point (the debate is real, not parallel monologues)
 - Be **3-6 sentences** — long enough to be substantive, short enough to stay sharp
 - Stay **in character** — the Adversary is blunt, the Philosopher is measured, the Visionary reframes
+- End with a **STANCE line** — FOR, AGAINST, or CONDITIONAL (with the condition) on the core question
+
+The debate must contain **real disagreement**: at least 2 personas hold a stance different from the verdict's position. Decide the stances before writing, and make each dissent follow from that persona's lens — never manufactured contrarianism. See `templates/debate-format.md` → Stance Rules.
 
 The verdict must:
-- Take a **clear position** — weasel words are not allowed in the verdict
+- Take a **clear position** — weasel words are not allowed in the verdict — labeled FOR, AGAINST, or CONDITIONAL
 - Include a **specific confidence percentage** with a one-line rationale
 - List **exactly 3 critical risks** (no more, no fewer) — the ones that could actually kill this
 - Provide **5 concrete next steps** — specific enough to act on tomorrow
+- Give the **minority report** to one of the dissenting personas
 
 ---
 

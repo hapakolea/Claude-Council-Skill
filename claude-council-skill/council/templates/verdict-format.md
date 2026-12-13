@@ -11,7 +11,7 @@ The verdict follows immediately after the debate section, separated by a blank l
                          THE VERDICT
 ═══════════════════════════════════════════════════════════════════
 
-POSITION: [One clear sentence. No hedging. Takes a side.]
+POSITION: [FOR | AGAINST | CONDITIONAL] — [One clear sentence. No hedging.]
 
 CONFIDENCE: [X]% — [One sentence explaining what drives that number
              and what would move it up or down.]
@@ -36,7 +36,7 @@ NEXT STEPS  (exactly 5, in order of priority)
 
 ──────────────────────────────────────────────────────────────────
 
-MINORITY REPORT: [THE PERSONA WHO WOULD DISAGREE MOST]
+MINORITY REPORT: [A PERSONA WHOSE STANCE DIFFERS FROM THE POSITION]
 "[1-2 sentences in that persona's voice, summarizing the strongest
   dissent from the majority position. Starts with their emoji.]"
 
@@ -48,6 +48,7 @@ MINORITY REPORT: [THE PERSONA WHO WOULD DISAGREE MOST]
 ## Verdict Rules
 
 ### POSITION
+- Starts with the Council's stance (FOR / AGAINST / CONDITIONAL), on the same scale as the persona STANCE lines.
 - One sentence. Active voice. Clear stance.
 - NOT: "It depends on several factors, but generally..."
 - NOT: "There are valid points on both sides..."
@@ -75,6 +76,7 @@ MINORITY REPORT: [THE PERSONA WHO WOULD DISAGREE MOST]
 
 ### MINORITY REPORT
 - This is the one persona whose dissent from the verdict is strongest and most credible
+- It must be one of the personas whose STANCE differs from the POSITION — never someone who voted with the majority
 - Write it in their voice, with their signature phrasing
 - It must present a genuine counterargument, not just say they disagree
 - It makes the verdict feel more earned — the Council considered the dissent and still landed here
@@ -88,5 +90,6 @@ Before finalizing:
 - [ ] Is the CONFIDENCE percentage calibrated? (Does 72% feel right given the uncertainty in the debate?)
 - [ ] Are the 3 CRITICAL RISKS the actual killers, or are they generic concerns dressed up as specific ones?
 - [ ] Are the 5 NEXT STEPS genuinely actionable tomorrow, or are they strategic platitudes?
-- [ ] Does the MINORITY REPORT present a genuinely uncomfortable counterpoint?
+- [ ] Do at least 2 persona stances differ from the POSITION's stance?
+- [ ] Does the MINORITY REPORT come from one of those dissenters, and present a genuinely uncomfortable counterpoint?
 - [ ] Would a reader who skips the debate and reads only the verdict still understand what to do?
