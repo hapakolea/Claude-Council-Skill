@@ -29,7 +29,6 @@ Real, full Council outputs for decision types not yet covered:
 How should the Council handle:
 - Decisions that are already made (post-hoc rationalization?)
 - Ethical dilemmas with no good answer
-- Questions that are actually just grief or loss dressed as decisions
 - Decisions where all options are genuinely equal
 
 ---
@@ -69,6 +68,9 @@ What do they care about most?]
 1. **[Category]** — [what they notice and why]
 2. **[Category]** — [what they notice and why]
 (4-6 items)
+
+## Lane (only if it sits close to an existing persona)
+[What this persona argues about, and what they leave to the neighbor.]
 
 ## Bias
 [1-2 sentences. What do they systematically underweight or overweight?

@@ -14,7 +14,7 @@ Use this exact structure for every Council output. Do not improvise the headers 
 
 ⚔ THE ADVERSARY
 [3-6 sentences. Blunt. Specific. Names the fatal flaw or most dangerous
- assumption. References or responds to at least one other persona.]
+ assumption. Speaks first, so anticipates what another persona will say.]
 STANCE: [FOR | AGAINST | CONDITIONAL] — [≤15 words: the call and why]
 
 ──────────────────────────────────────────────────────────────────
@@ -92,7 +92,7 @@ Plan the stances before writing the blocks, so each persona argues toward its st
 ## Debate Authenticity Checklist
 
 Before finalizing the debate section, verify:
-- [ ] Do any two personas sound the same? If yes, rewrite the less distinctive one.
+- [ ] Do any two personas sound the same? If yes, rewrite the less distinctive one. Check Adversary against Scientist and Philosopher against Humanist first, using their Lane sections.
 - [ ] Does every persona make at least one SPECIFIC claim (number, name, mechanism)?
 - [ ] Is every number either sourced, labeled as an estimate, or the user's own? (Delete or relabel any statistic that only sounds real.)
 - [ ] Does every persona block end with a `STANCE:` line?

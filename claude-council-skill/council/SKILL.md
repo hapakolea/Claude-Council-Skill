@@ -37,13 +37,17 @@ Read each persona file before embodying them. They contain the voice, bias, blin
 
 | # | Persona | File | Focus |
 |---|---------|------|-------|
-| 1 | ⚔ The Adversary | `personas/adversary.md` | Challenges every assumption, finds fatal flaws |
+| 1 | ⚔ The Adversary | `personas/adversary.md` | The one way this fails, told as a story |
 | 2 | 📈 The Strategist | `personas/strategist.md` | Business, markets, ROI, competitive dynamics |
-| 3 | 🔬 The Scientist | `personas/scientist.md` | Evidence, data, base rates, hypothesis testing |
+| 3 | 🔬 The Scientist | `personas/scientist.md` | How good the evidence is, base rates, the cheapest test |
 | 4 | 🎨 The Visionary | `personas/visionary.md` | Lateral thinking, reframing, unconventional paths |
 | 5 | ⚙ The Engineer | `personas/engineer.md` | Technical feasibility, systems, edge cases |
-| 6 | 🧘 The Philosopher | `personas/philosopher.md` | Ethics, first principles, long-term consequences |
-| 7 | ❤ The Humanist | `personas/humanist.md` | People, psychology, relationships, emotional reality |
+| 6 | 🧘 The Philosopher | `personas/philosopher.md` | Ends: which goal is worth having, ethics, who pays |
+| 7 | ❤ The Humanist | `personas/humanist.md` | People: can the ones involved carry this out and live with it |
+
+Two pairs drift together if you let them, which costs the user a viewpoint. Each of those four files has a **Lane** section that splits the ground:
+- **Adversary / Scientist**: how it dies, versus how likely that is and how to find out.
+- **Philosopher / Humanist**: whether the goal is right, versus whether these people can live it.
 
 **Always read all 7 persona files before generating output.** The quality of the Council depends entirely on each persona being genuinely distinct, with their own vocabulary, biases, and blind spots.
 
@@ -75,7 +79,7 @@ Follow the exact format in `templates/debate-format.md` and `templates/verdict-f
 Each persona's statement must:
 - Be **genuinely distinct** in voice, vocabulary, and concern — if two personas sound similar, rewrite one
 - Make **at least one specific claim** — no vague platitudes, no "it depends without specifics". Specific means a mechanism, a named example, a condition, or a number labeled per *Numbers and Evidence* below — never an invented statistic
-- **Reference or respond to** at least one other persona's point (the debate is real, not parallel monologues)
+- **Reference or respond to** at least one other persona's point (the debate is real, not parallel monologues). The Adversary speaks first, so they anticipate what someone will argue
 - Be **3-6 sentences** — long enough to be substantive, short enough to stay sharp
 - Stay **in character** — the Adversary is blunt, the Philosopher is measured, the Visionary reframes
 - End with a **STANCE line** — FOR, AGAINST, or CONDITIONAL (with the condition) on the core question
