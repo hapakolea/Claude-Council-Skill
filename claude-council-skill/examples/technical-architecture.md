@@ -40,8 +40,8 @@ STANCE: AGAINST — Diagnose first; this is almost certainly fixable without new
 ──────────────────────────────────────────────────────────────────
 
 🧘 THE PHILOSOPHER
-There's something worth naming about why this question is being asked. The team is feeling friction. That's real. "Microservices" is the solution that's visible and has a name — it's the thing they've heard solves this category of problem. But I'd want to ask: is this a technical problem at all, or is it a team problem that's expressing itself as a technical complaint? In 4-person teams, "the codebase is hard to work in" can sometimes mean "we don't have shared conventions," "we're not communicating well about what we're each building," or "we're moving so fast nobody has time to read anyone else's code." Those are coordination and culture problems. The Visionary's modular refactor might help. But it won't fix a team that doesn't have a shared vision of what clean code looks like for this product.
-STANCE: AGAINST — This may be a team problem wearing a technical costume.
+What is this codebase for? At 200 users it exists to help you find out what people need, and most of it will be thrown away once you know. Good architecture and fast learning are both worth having, and right now they compete for the same four people. A microservices system serves a company you hope to become, and the cost falls on the users you already have, who would wait months for the things they asked for. I'd choose learning, and I'd say so to the team out loud, so that rough code becomes a decision you made together.
+STANCE: AGAINST — The code's job right now is learning, and this serves a different goal.
 
 ──────────────────────────────────────────────────────────────────
 

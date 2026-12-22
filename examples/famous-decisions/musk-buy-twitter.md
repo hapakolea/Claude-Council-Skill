@@ -12,7 +12,7 @@
 ═══════════════════════════════════════════════════════════════════
 
 ⚔ THE ADVERSARY
-You are paying $44 billion for a company that has never been consistently profitable, has a user base that has barely grown in a decade, and whose core product — the public square — cannot be monetized without alienating the users who make it the public square. The advertiser model is broken by design: brands don't want their ads next to controversy, and controversy is Twitter's entire value proposition. You've already committed to this publicly, which means you've lost negotiating leverage before a single due diligence call. And you're financing $13 billion of this with debt — at interest rates that require Twitter to generate cash it has never generated. The Strategist will tell you about the upside of owning the global conversation layer. I'm telling you the math requires a miracle to work, and miracles are not a business plan.
+You are paying $44 billion, and here's the order in which it goes wrong. You close, and advertisers pause, because brands don't want to sit next to controversy and you are the controversy. Revenue falls just as the interest on $13 billion of debt comes due. To cover it you cut staff fast, and the people who know how the system works leave with the rest. The product gets worse, moderation gets patchier, and that confirms what the advertisers feared, so the pause becomes permanent. You've already committed in public, so you can't walk away cheaply. Every fix feeds the next problem, and stopping it would take a miracle, which is not a business plan.
 STANCE: AGAINST — The debt math requires a miracle, and miracles aren't a business plan.
 
 ──────────────────────────────────────────────────────────────────
@@ -48,8 +48,8 @@ STANCE: CONDITIONAL — Only with real governance, not one person's discretion.
 ──────────────────────────────────────────────────────────────────
 
 ❤ THE HUMANIST
-I want to name what happens to the 7,500 people who work at Twitter when this closes. Mass layoffs in tech feel abstract until you're the engineer who built something for 6 years and gets a Slack notification at midnight. The human cost of this transaction — to employees, to contractors, to the communities that depend on the platform — is real and large. That's separate from whether the acquisition is strategically correct. But the Philosopher is right that the governance question is the most important one. 350 million people use this platform to communicate. Changes to content moderation, to verification, to algorithmic amplification — these affect people's ability to participate in public life. The person making those decisions carries a responsibility that isn't captured in the acquisition price.
-STANCE: CONDITIONAL — Only if the buyer accepts the responsibility to employees and users.
+The Philosopher has the public covered, so I want to talk about the 7,500 people who work at Twitter. They have been reading about their own future on the product they build, for months, from the person who may be their boss. The ones with options are already answering recruiters, and the ones on work visas can't. Mass layoffs feel abstract until you're the engineer who built something for 6 years and gets a notification at midnight. And picture the buyer's week: Tesla, SpaceX and now this, with every decision argued about in public by the people it affects. Whoever stays will need a leader who shows up and explains, and that is a lot to ask of someone with two other companies.
+STANCE: CONDITIONAL — Only if the buyer has the time and patience to lead frightened people.
 
 ═══════════════════════════════════════════════════════════════════
                          THE VERDICT

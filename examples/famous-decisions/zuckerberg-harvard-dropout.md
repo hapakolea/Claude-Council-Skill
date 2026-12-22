@@ -42,8 +42,8 @@ STANCE: FOR — Part-time leadership of a system under this growth will break it
 ──────────────────────────────────────────────────────────────────
 
 🧘 THE PHILOSOPHER
-You are 19 years old. I want to sit with that. The decisions that feel most urgent at 19 are often the ones that benefit most from the question: what is the worst realistic outcome, and can I live with it? If Facebook fails after you drop out, you are 22 years old, you built a product that 1 million people used, and you have more real-world learning than any MBA program provides. Harvard will likely take you back; if not, your track record speaks louder than the credential. If you stay and Facebook loses the market to a competitor, you have a Harvard degree and the permanent knowledge that you had a shot at something historic and didn't take it. The Philosopher doesn't tell you which is worse. The Philosopher tells you: you already know which you could live with.
-STANCE: CONDITIONAL — Go only if you can live with the version where it fails.
+Everyone is debating what this does for you. A million people have handed you their names, photos and friendships, and they are the party missing from this room. Finishing a degree and running their social lives are both serious commitments, and you can't honor both at full strength. If you see this as a startup, the choice is about your career and either answer is respectable. If you see it as a place where people live part of their lives, then you owe them more than your spare time, and you also owe them limits on what you'll do with what they've shared. Leave for that second reason, with those limits written down, or stay in school.
+STANCE: CONDITIONAL — Only if you accept what you owe the million people who trust you.
 
 ──────────────────────────────────────────────────────────────────
 
