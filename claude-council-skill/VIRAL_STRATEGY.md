@@ -84,7 +84,7 @@ Curious what decision types the HN community would throw at it.
 **Tweet 3:**
 > 📈 THE STRATEGIST:
 > 
-> "The market gap is real — freelance finance tools is $4B with 30% YoY growth. But expense reporting might be the feature, not the product.
+> "The market gap looks real, though that's my rough read and not a sourced number. But expense reporting might be the feature, not the product.
 > 
 > The Adversary is asking the right question. I want to give the context they skipped."
 
