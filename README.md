@@ -60,12 +60,11 @@ The Council won't convene for a crisis or for grief. Claude answers those direct
 ═══════════════════════════════════════════════════════════════════
 
 ⚔ THE ADVERSARY
-Three months of building before talking to customers is exactly
-backwards. You've invested enough time to feel attached to this idea,
-but you still don't have one confirmed paying customer. Quitting now
-doesn't solve that — it just adds financial pressure to a validation
-problem. Show me 5 people who said "I would pay $X for this right now."
-Without that, nothing else in this conversation matters.
+Here's how this goes. You resign and build the features you already had
+in mind. In month four you show freelancers, who say it's great and go
+back to their spreadsheet. Now you need income, so you freelance, and the
+product is a nights-and-weekends project again, without the salary. Show
+me 5 people who said "I would pay $X for this right now."
 STANCE: AGAINST — No one has paid yet; quitting adds pressure to an unvalidated idea.
 
 ──────────────────────────────────────────────────────────────────
@@ -110,12 +109,11 @@ STANCE: CONDITIONAL — Freeze features and find the one workflow users need fir
 ──────────────────────────────────────────────────────────────────
 
 🧘 THE PHILOSOPHER
-What does this mean to you beyond the outcome? Because if you're
-optimizing for "successful business" — the others are giving you the
-right advice. But if this is about autonomy, about building something
-that's yours — you're making a different decision entirely. Get clear
-on that first. And if it's the second, I part ways with the others:
-five customers is the wrong test. Set a runway, pick a date, and go.
+What is this for? "Build a successful business" and "own my time" sound
+like one goal, and they aren't: the first can take every hour you have.
+If it's the business, the others are giving you the right advice. If it's
+your time, I part ways with them: five customers is the wrong test. Set a
+runway, pick a date, and go.
 STANCE: FOR — If this is about owning your work, set a runway date and go.
 
 ──────────────────────────────────────────────────────────────────
